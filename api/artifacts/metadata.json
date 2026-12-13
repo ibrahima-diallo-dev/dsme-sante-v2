@@ -1,0 +1,42 @@
+{
+  "modele_retenu": "LogisticRegression",
+  "seuil_letalite": 0.00303951367781155,
+  "seuil_prediction": 0.5,
+  "bandes_risque": {
+    "faible_max": 0.4,
+    "vigilance_max": 0.6
+  },
+  "num_features": [
+    "cas_total",
+    "part_mas",
+    "ratio_pneumo_mas",
+    "ratio_diarrhee_mas",
+    "n_deces_dispo"
+  ],
+  "cat_features": [
+    "region"
+  ],
+  "regions": [
+    "DAKAR",
+    "DIOURBEL",
+    "FATICK",
+    "KAFFRINE",
+    "KAOLACK",
+    "KEDOUGOU",
+    "KOLDA",
+    "LOUGA",
+    "MATAM",
+    "SAINT LOUIS",
+    "SEDHIOU",
+    "TAMBACOUNDA",
+    "THIES",
+    "ZIGUINCHOR"
+  ],
+  "n_train": 104,
+  "n_test": 27,
+  "n_total": 131,
+  "graine": 42,
+  "source": "dsme_clean.csv",
+  "protocole": "RepeatedStratifiedKFold(5 folds x 5 repetitions) sur le train seul",
+  "version": "1.0.0"
+}

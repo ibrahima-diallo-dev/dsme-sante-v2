@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: dsme-sante-api
+    runtime: docker
+    rootDir: api
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /health
+    autoDeploy: true

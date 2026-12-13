@@ -1,0 +1,1457 @@
+{
+  "kpis": {
+    "lignes_brutes": 141,
+    "lignes_apres_aberrants": 139,
+    "lignes_modelisees": 131,
+    "n_regions": 14,
+    "periode": {
+      "min": 2016,
+      "max": 2025
+    },
+    "seuil_letalite_median": 0.00303951367781155,
+    "letalite_moyenne": 0.00462368283517758,
+    "cas_total_cumules": 1399822.0,
+    "deces_total_cumules": 4926.0,
+    "positifs": 66,
+    "negatifs": 65,
+    "pathologies": [
+      "mas",
+      "mam",
+      "diarrhee",
+      "pneumonie"
+    ]
+  },
+  "anomalies_saisie": [
+    {
+      "region": "ZIGUINCHOR",
+      "annee": 2017,
+      "variable": "diarrhee_cas",
+      "valeur": 11114063.0,
+      "mediane": 352.0,
+      "multiple_mediane": 31574.0
+    },
+    {
+      "region": "SAINT LOUIS",
+      "annee": 2017,
+      "variable": "pneumonie_cas",
+      "valeur": 323359.0,
+      "mediane": 1764.0,
+      "multiple_mediane": 183.3
+    }
+  ],
+  "valeurs_manquantes": [
+    {
+      "variable": "deces_neonatal_audites",
+      "manquantes": 47,
+      "pct": 35.88
+    },
+    {
+      "variable": "diarrhee_deces",
+      "manquantes": 42,
+      "pct": 32.06
+    },
+    {
+      "variable": "mam_deces",
+      "manquantes": 34,
+      "pct": 25.95
+    },
+    {
+      "variable": "deces_maternel_audites",
+      "manquantes": 23,
+      "pct": 17.56
+    },
+    {
+      "variable": "pneumonie_deces",
+      "manquantes": 21,
+      "pct": 16.03
+    },
+    {
+      "variable": "mas_deces",
+      "manquantes": 6,
+      "pct": 4.58
+    },
+    {
+      "variable": "deces_maternel_cas",
+      "manquantes": 3,
+      "pct": 2.29
+    },
+    {
+      "variable": "deces_neonatal_cas",
+      "manquantes": 1,
+      "pct": 0.76
+    }
+  ],
+  "regions": [
+    {
+      "region": "TAMBACOUNDA",
+      "lat": 13.7708,
+      "lon": -13.6673,
+      "n_observations": 10,
+      "letalite_moyenne": 0.00965684013518785,
+      "pct_annees_letalite_elevee": 90.0,
+      "cas_moyens": 8687.7,
+      "cas_total_cumules": 86877.0,
+      "mas_cas_moyens": 2046.8,
+      "pneumonie_cas_moyens": 3303.4
+    },
+    {
+      "region": "KAOLACK",
+      "lat": 14.152,
+      "lon": -16.0728,
+      "n_observations": 10,
+      "letalite_moyenne": 0.008351379944782095,
+      "pct_annees_letalite_elevee": 70.0,
+      "cas_moyens": 9906.3,
+      "cas_total_cumules": 99063.0,
+      "mas_cas_moyens": 1682.2,
+      "pneumonie_cas_moyens": 4365.6
+    },
+    {
+      "region": "SEDHIOU",
+      "lat": 12.7081,
+      "lon": -15.5569,
+      "n_observations": 9,
+      "letalite_moyenne": 0.005821566245183149,
+      "pct_annees_letalite_elevee": 66.66666666666666,
+      "cas_moyens": 4517.111111111111,
+      "cas_total_cumules": 40654.0,
+      "mas_cas_moyens": 727.4444444444445,
+      "pneumonie_cas_moyens": 2414.5555555555557
+    },
+    {
+      "region": "DIOURBEL",
+      "lat": 14.65,
+      "lon": -16.2333,
+      "n_observations": 10,
+      "letalite_moyenne": 0.005135068504155868,
+      "pct_annees_letalite_elevee": 90.0,
+      "cas_moyens": 17672.5,
+      "cas_total_cumules": 176725.0,
+      "mas_cas_moyens": 3854.1,
+      "pneumonie_cas_moyens": 5265.4
+    },
+    {
+      "region": "ZIGUINCHOR",
+      "lat": 12.5833,
+      "lon": -16.2719,
+      "n_observations": 8,
+      "letalite_moyenne": 0.004845065544020198,
+      "pct_annees_letalite_elevee": 37.5,
+      "cas_moyens": 5013.875,
+      "cas_total_cumules": 40111.0,
+      "mas_cas_moyens": 396.875,
+      "pneumonie_cas_moyens": 2361.0
+    },
+    {
+      "region": "KOLDA",
+      "lat": 12.8939,
+      "lon": -14.9408,
+      "n_observations": 10,
+      "letalite_moyenne": 0.004504323496754093,
+      "pct_annees_letalite_elevee": 40.0,
+      "cas_moyens": 8218.1,
+      "cas_total_cumules": 82181.0,
+      "mas_cas_moyens": 1092.2,
+      "pneumonie_cas_moyens": 3688.6
+    },
+    {
+      "region": "THIES",
+      "lat": 14.7886,
+      "lon": -16.9246,
+      "n_observations": 10,
+      "letalite_moyenne": 0.0044960482096006605,
+      "pct_annees_letalite_elevee": 50.0,
+      "cas_moyens": 18737.0,
+      "cas_total_cumules": 187370.0,
+      "mas_cas_moyens": 1939.3,
+      "pneumonie_cas_moyens": 9299.2
+    },
+    {
+      "region": "MATAM",
+      "lat": 15.6559,
+      "lon": -13.2554,
+      "n_observations": 9,
+      "letalite_moyenne": 0.004294519163743792,
+      "pct_annees_letalite_elevee": 66.66666666666666,
+      "cas_moyens": 6883.555555555556,
+      "cas_total_cumules": 61952.0,
+      "mas_cas_moyens": 1625.888888888889,
+      "pneumonie_cas_moyens": 990.1111111111111
+    },
+    {
+      "region": "SAINT LOUIS",
+      "lat": 16.0179,
+      "lon": -16.4896,
+      "n_observations": 9,
+      "letalite_moyenne": 0.0038417000911226285,
+      "pct_annees_letalite_elevee": 44.44444444444444,
+      "cas_moyens": 8893.555555555555,
+      "cas_total_cumules": 80042.0,
+      "mas_cas_moyens": 1423.2222222222222,
+      "pneumonie_cas_moyens": 3551.3333333333335
+    },
+    {
+      "region": "FATICK",
+      "lat": 14.339,
+      "lon": -16.4111,
+      "n_observations": 10,
+      "letalite_moyenne": 0.003832774462918326,
+      "pct_annees_letalite_elevee": 40.0,
+      "cas_moyens": 10084.8,
+      "cas_total_cumules": 100848.0,
+      "mas_cas_moyens": 1334.6,
+      "pneumonie_cas_moyens": 4457.0
+    },
+    {
+      "region": "LOUGA",
+      "lat": 15.6144,
+      "lon": -16.2286,
+      "n_observations": 10,
+      "letalite_moyenne": 0.0027717732930242355,
+      "pct_annees_letalite_elevee": 30.0,
+      "cas_moyens": 8514.4,
+      "cas_total_cumules": 85144.0,
+      "mas_cas_moyens": 2033.4,
+      "pneumonie_cas_moyens": 1974.7
+    },
+    {
+      "region": "DAKAR",
+      "lat": 14.7167,
+      "lon": -17.4677,
+      "n_observations": 10,
+      "letalite_moyenne": 0.0025909480691473073,
+      "pct_annees_letalite_elevee": 30.0,
+      "cas_moyens": 20274.3,
+      "cas_total_cumules": 202743.0,
+      "mas_cas_moyens": 2561.9,
+      "pneumonie_cas_moyens": 7475.6
+    },
+    {
+      "region": "KEDOUGOU",
+      "lat": 12.5605,
+      "lon": -12.1808,
+      "n_observations": 7,
+      "letalite_moyenne": 0.001768551992498443,
+      "pct_annees_letalite_elevee": 28.57142857142857,
+      "cas_moyens": 4520.714285714285,
+      "cas_total_cumules": 31645.0,
+      "mas_cas_moyens": 664.2857142857143,
+      "pneumonie_cas_moyens": 2374.714285714286
+    },
+    {
+      "region": "KAFFRINE",
+      "lat": 14.1014,
+      "lon": -15.5508,
+      "n_observations": 9,
+      "letalite_moyenne": 0.0017278258280513216,
+      "pct_annees_letalite_elevee": 11.11111111111111,
+      "cas_moyens": 13829.666666666666,
+      "cas_total_cumules": 124467.0,
+      "mas_cas_moyens": 1949.4444444444443,
+      "pneumonie_cas_moyens": 7540.111111111111
+    }
+  ],
+  "distribution_letalite": [
+    {
+      "bin_debut": 0.00017670966601873123,
+      "bin_fin": 0.0027271158888789323,
+      "effectif": 61
+    },
+    {
+      "bin_debut": 0.0027271158888789323,
+      "bin_fin": 0.005277522111739133,
+      "effectif": 32
+    },
+    {
+      "bin_debut": 0.005277522111739133,
+      "bin_fin": 0.007827928334599336,
+      "effectif": 19
+    },
+    {
+      "bin_debut": 0.007827928334599336,
+      "bin_fin": 0.010378334557459536,
+      "effectif": 10
+    },
+    {
+      "bin_debut": 0.010378334557459536,
+      "bin_fin": 0.012928740780319737,
+      "effectif": 3
+    },
+    {
+      "bin_debut": 0.012928740780319737,
+      "bin_fin": 0.01547914700317994,
+      "effectif": 3
+    },
+    {
+      "bin_debut": 0.01547914700317994,
+      "bin_fin": 0.018029553226040138,
+      "effectif": 1
+    },
+    {
+      "bin_debut": 0.018029553226040138,
+      "bin_fin": 0.02057995944890034,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.02057995944890034,
+      "bin_fin": 0.02313036567176054,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.02313036567176054,
+      "bin_fin": 0.02568077189462074,
+      "effectif": 1
+    },
+    {
+      "bin_debut": 0.02568077189462074,
+      "bin_fin": 0.02823117811748094,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.02823117811748094,
+      "bin_fin": 0.030781584340341145,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.030781584340341145,
+      "bin_fin": 0.033331990563201346,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.033331990563201346,
+      "bin_fin": 0.035882396786061546,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.035882396786061546,
+      "bin_fin": 0.03843280300892175,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.03843280300892175,
+      "bin_fin": 0.04098320923178195,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.04098320923178195,
+      "bin_fin": 0.04353361545464215,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.04353361545464215,
+      "bin_fin": 0.04608402167750235,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.04608402167750235,
+      "bin_fin": 0.04863442790036255,
+      "effectif": 0
+    },
+    {
+      "bin_debut": 0.04863442790036255,
+      "bin_fin": 0.05118483412322275,
+      "effectif": 1
+    }
+  ],
+  "correlations_spearman": [
+    {
+      "variable": "deces_total",
+      "spearman": 0.4633872721170194
+    },
+    {
+      "variable": "ratio_pneumo_mas",
+      "spearman": -0.3986387658143383
+    },
+    {
+      "variable": "pneumonie_cas",
+      "spearman": -0.37986441039876157
+    },
+    {
+      "variable": "part_mas",
+      "spearman": 0.364367693375327
+    },
+    {
+      "variable": "cas_total",
+      "spearman": -0.29438463458179553
+    },
+    {
+      "variable": "mam_cas",
+      "spearman": -0.20131132751720432
+    },
+    {
+      "variable": "n_deces_dispo",
+      "spearman": 0.18263195369051605
+    },
+    {
+      "variable": "mas_cas",
+      "spearman": -0.12528209022450096
+    },
+    {
+      "variable": "diarrhee_cas",
+      "spearman": -0.09933365630016812
+    },
+    {
+      "variable": "ratio_diarrhee_mas",
+      "spearman": -0.01790957134468585
+    }
+  ],
+  "pca": {
+    "pc1_variance_expliquee": 0.5510126633319101,
+    "pc2_variance_expliquee": 0.21732153079270014,
+    "points": [
+      {
+        "region": "DAKAR",
+        "annee": 2016,
+        "letalite": 0.0010209538626087802,
+        "y": 0,
+        "pc1": -4.4583,
+        "pc2": 0.3458
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2016,
+        "letalite": 0.00303951367781155,
+        "y": 1,
+        "pc1": -3.5032,
+        "pc2": 1.5814
+      },
+      {
+        "region": "FATICK",
+        "annee": 2016,
+        "letalite": 0.002987025109679828,
+        "y": 0,
+        "pc1": -2.5338,
+        "pc2": 2.0067
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2016,
+        "letalite": 0.0020151133501259445,
+        "y": 0,
+        "pc1": -2.8433,
+        "pc2": -0.3069
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2016,
+        "letalite": 0.0015071049232094158,
+        "y": 0,
+        "pc1": -1.2641,
+        "pc2": 0.8978
+      },
+      {
+        "region": "KEDOUGOU",
+        "annee": 2016,
+        "letalite": 0.004841664485736718,
+        "y": 1,
+        "pc1": -2.2386,
+        "pc2": 1.1857
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2016,
+        "letalite": 0.0024246097893620244,
+        "y": 0,
+        "pc1": 0.5831,
+        "pc2": 0.0948
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2016,
+        "letalite": 0.0003812137846904544,
+        "y": 0,
+        "pc1": -0.3837,
+        "pc2": 0.36
+      },
+      {
+        "region": "MATAM",
+        "annee": 2016,
+        "letalite": 0.009405441719852201,
+        "y": 1,
+        "pc1": 0.9852,
+        "pc2": -0.0636
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2016,
+        "letalite": 0.0034048348655090228,
+        "y": 1,
+        "pc1": -0.3749,
+        "pc2": 0.2265
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2016,
+        "letalite": 0.003623422840504691,
+        "y": 1,
+        "pc1": -1.2899,
+        "pc2": 0.4208
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2016,
+        "letalite": 0.025016812373907196,
+        "y": 1,
+        "pc1": -0.4657,
+        "pc2": -0.8143
+      },
+      {
+        "region": "THIES",
+        "annee": 2016,
+        "letalite": 0.0022913367254102503,
+        "y": 0,
+        "pc1": -3.1529,
+        "pc2": -0.7144
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2016,
+        "letalite": 0.0010804521276595745,
+        "y": 0,
+        "pc1": -5.9216,
+        "pc2": 6.2098
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2017,
+        "letalite": 0.003676982645756149,
+        "y": 1,
+        "pc1": -2.5647,
+        "pc2": -1.2254
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2017,
+        "letalite": 0.001893454787370145,
+        "y": 0,
+        "pc1": -2.9291,
+        "pc2": -0.8802
+      },
+      {
+        "region": "FATICK",
+        "annee": 2017,
+        "letalite": 0.002066810862773372,
+        "y": 0,
+        "pc1": -2.1877,
+        "pc2": -0.5944
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2017,
+        "letalite": 0.0018774534903567162,
+        "y": 0,
+        "pc1": -2.4718,
+        "pc2": -1.0069
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2017,
+        "letalite": 0.004255606592812753,
+        "y": 1,
+        "pc1": -1.1331,
+        "pc2": -0.5562
+      },
+      {
+        "region": "KEDOUGOU",
+        "annee": 2017,
+        "letalite": 0.0015082956259426848,
+        "y": 0,
+        "pc1": -0.1986,
+        "pc2": 2.0696
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2017,
+        "letalite": 0.00874495483374976,
+        "y": 1,
+        "pc1": -0.3277,
+        "pc2": 0.2027
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2017,
+        "letalite": 0.0028034911399100765,
+        "y": 0,
+        "pc1": -0.498,
+        "pc2": -1.1094
+      },
+      {
+        "region": "MATAM",
+        "annee": 2017,
+        "letalite": 0.0024810817516437165,
+        "y": 0,
+        "pc1": 0.4518,
+        "pc2": 0.0035
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2017,
+        "letalite": 0.0031494645910195265,
+        "y": 1,
+        "pc1": -0.6831,
+        "pc2": -0.6024
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2017,
+        "letalite": 0.004967181124711726,
+        "y": 1,
+        "pc1": -0.6944,
+        "pc2": 0.3566
+      },
+      {
+        "region": "THIES",
+        "annee": 2017,
+        "letalite": 0.006060477182835027,
+        "y": 1,
+        "pc1": -4.7001,
+        "pc2": -0.931
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2018,
+        "letalite": 0.003389830508474576,
+        "y": 1,
+        "pc1": -1.9043,
+        "pc2": -0.9571
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2018,
+        "letalite": 0.00495629449400739,
+        "y": 1,
+        "pc1": -1.0939,
+        "pc2": -0.9179
+      },
+      {
+        "region": "FATICK",
+        "annee": 2018,
+        "letalite": 0.0013847219016847449,
+        "y": 0,
+        "pc1": -1.8152,
+        "pc2": -0.2591
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2018,
+        "letalite": 0.0010024269283528543,
+        "y": 0,
+        "pc1": -1.6973,
+        "pc2": -0.6427
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2018,
+        "letalite": 0.0025196383577886466,
+        "y": 0,
+        "pc1": -1.5958,
+        "pc2": -0.3244
+      },
+      {
+        "region": "KEDOUGOU",
+        "annee": 2018,
+        "letalite": 0.00017670966601873123,
+        "y": 0,
+        "pc1": 0.3324,
+        "pc2": 1.9317
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2018,
+        "letalite": 0.005913978494623656,
+        "y": 1,
+        "pc1": -2.6314,
+        "pc2": 0.6744
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2018,
+        "letalite": 0.0033044846577498033,
+        "y": 1,
+        "pc1": 1.0592,
+        "pc2": 0.7887
+      },
+      {
+        "region": "MATAM",
+        "annee": 2018,
+        "letalite": 0.005479452054794521,
+        "y": 1,
+        "pc1": 0.3808,
+        "pc2": -0.0072
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2018,
+        "letalite": 0.0023581899298916508,
+        "y": 0,
+        "pc1": -1.3572,
+        "pc2": -0.5826
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2018,
+        "letalite": 0.0019474196689386564,
+        "y": 0,
+        "pc1": 0.1817,
+        "pc2": 0.3261
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2018,
+        "letalite": 0.005541467079928618,
+        "y": 1,
+        "pc1": -0.4051,
+        "pc2": -0.6983
+      },
+      {
+        "region": "THIES",
+        "annee": 2018,
+        "letalite": 0.002413224470096127,
+        "y": 0,
+        "pc1": -2.8202,
+        "pc2": -0.4644
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2018,
+        "letalite": 0.005353557885344635,
+        "y": 1,
+        "pc1": -1.6719,
+        "pc2": 0.9307
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2019,
+        "letalite": 0.0009329290640722353,
+        "y": 0,
+        "pc1": -1.4617,
+        "pc2": -0.449
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2019,
+        "letalite": 0.005097556688345931,
+        "y": 1,
+        "pc1": -1.1035,
+        "pc2": -0.9034
+      },
+      {
+        "region": "FATICK",
+        "annee": 2019,
+        "letalite": 0.0004207995190862639,
+        "y": 0,
+        "pc1": -1.1896,
+        "pc2": 0.1331
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2019,
+        "letalite": 0.00027495188342040145,
+        "y": 0,
+        "pc1": -1.1315,
+        "pc2": 0.0063
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2019,
+        "letalite": 0.002815927279913052,
+        "y": 0,
+        "pc1": -1.5753,
+        "pc2": -0.4756
+      },
+      {
+        "region": "KEDOUGOU",
+        "annee": 2019,
+        "letalite": 0.0011632415664986429,
+        "y": 0,
+        "pc1": -0.0659,
+        "pc2": 0.4087
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2019,
+        "letalite": 0.0015184381778741865,
+        "y": 0,
+        "pc1": -1.7351,
+        "pc2": 0.4363
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2019,
+        "letalite": 0.002053579762904882,
+        "y": 0,
+        "pc1": 0.9165,
+        "pc2": 0.5544
+      },
+      {
+        "region": "MATAM",
+        "annee": 2019,
+        "letalite": 0.004326433661350526,
+        "y": 1,
+        "pc1": 0.3863,
+        "pc2": -0.9317
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2019,
+        "letalite": 0.0021056225813794673,
+        "y": 0,
+        "pc1": -1.0914,
+        "pc2": -0.8297
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2019,
+        "letalite": 0.0021085925144965737,
+        "y": 0,
+        "pc1": -0.6978,
+        "pc2": -0.7899
+      },
+      {
+        "region": "THIES",
+        "annee": 2019,
+        "letalite": 0.0023249609330335025,
+        "y": 0,
+        "pc1": -2.4279,
+        "pc2": -0.7443
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2019,
+        "letalite": 0.0026465028355387526,
+        "y": 0,
+        "pc1": -2.1288,
+        "pc2": 0.4467
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2020,
+        "letalite": 0.0022596033140848608,
+        "y": 0,
+        "pc1": -1.1042,
+        "pc2": -0.8452
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2020,
+        "letalite": 0.005480180899175313,
+        "y": 1,
+        "pc1": -0.1818,
+        "pc2": -1.1102
+      },
+      {
+        "region": "FATICK",
+        "annee": 2020,
+        "letalite": 0.0013263772216818464,
+        "y": 0,
+        "pc1": -0.1781,
+        "pc2": 0.9093
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2020,
+        "letalite": 0.0011336515513126492,
+        "y": 0,
+        "pc1": -1.167,
+        "pc2": -0.7241
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2020,
+        "letalite": 0.005478087649402391,
+        "y": 1,
+        "pc1": -1.0804,
+        "pc2": -0.3794
+      },
+      {
+        "region": "KEDOUGOU",
+        "annee": 2020,
+        "letalite": 0.0031938677738741618,
+        "y": 1,
+        "pc1": 0.8791,
+        "pc2": 1.8595
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2020,
+        "letalite": 0.0018961158354401286,
+        "y": 0,
+        "pc1": -1.9805,
+        "pc2": -0.4572
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2020,
+        "letalite": 0.0013290802764486975,
+        "y": 0,
+        "pc1": 1.1587,
+        "pc2": 0.435
+      },
+      {
+        "region": "MATAM",
+        "annee": 2020,
+        "letalite": 0.003806870937790158,
+        "y": 1,
+        "pc1": 0.5566,
+        "pc2": -0.9151
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2020,
+        "letalite": 0.001536622844459621,
+        "y": 0,
+        "pc1": -1.2497,
+        "pc2": -0.6775
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2020,
+        "letalite": 0.0021488571986716157,
+        "y": 0,
+        "pc1": -0.0244,
+        "pc2": -0.516
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2020,
+        "letalite": 0.00431075773541527,
+        "y": 1,
+        "pc1": -0.2043,
+        "pc2": -0.7513
+      },
+      {
+        "region": "THIES",
+        "annee": 2020,
+        "letalite": 0.002277462809516887,
+        "y": 0,
+        "pc1": -1.8089,
+        "pc2": -0.7152
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2020,
+        "letalite": 0.0026484219819024497,
+        "y": 0,
+        "pc1": -0.863,
+        "pc2": -0.1491
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2021,
+        "letalite": 0.002119965082928046,
+        "y": 0,
+        "pc1": -0.4407,
+        "pc2": -0.9553
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2021,
+        "letalite": 0.0037139015175769994,
+        "y": 1,
+        "pc1": 0.7702,
+        "pc2": -1.3215
+      },
+      {
+        "region": "FATICK",
+        "annee": 2021,
+        "letalite": 0.0010758998435054772,
+        "y": 0,
+        "pc1": 0.3936,
+        "pc2": -0.0782
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2021,
+        "letalite": 0.0013359366971534272,
+        "y": 0,
+        "pc1": 0.728,
+        "pc2": -0.9213
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2021,
+        "letalite": 0.0032406439473134014,
+        "y": 1,
+        "pc1": 0.3565,
+        "pc2": -0.6475
+      },
+      {
+        "region": "KEDOUGOU",
+        "annee": 2021,
+        "letalite": 0.0006142506142506142,
+        "y": 0,
+        "pc1": 2.2804,
+        "pc2": 1.4721
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2021,
+        "letalite": 0.001419698314108252,
+        "y": 0,
+        "pc1": 0.7795,
+        "pc2": -0.8165
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2021,
+        "letalite": 0.0010840761262346423,
+        "y": 0,
+        "pc1": 1.5197,
+        "pc2": -0.3801
+      },
+      {
+        "region": "MATAM",
+        "annee": 2021,
+        "letalite": 0.0015688032272523531,
+        "y": 0,
+        "pc1": 1.0402,
+        "pc2": -0.14
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2021,
+        "letalite": 0.0024887414079165678,
+        "y": 0,
+        "pc1": 0.8792,
+        "pc2": -0.0649
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2021,
+        "letalite": 0.0024906600249066002,
+        "y": 0,
+        "pc1": 0.8454,
+        "pc2": -0.6469
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2021,
+        "letalite": 0.003870673952641166,
+        "y": 1,
+        "pc1": 1.4326,
+        "pc2": -1.2151
+      },
+      {
+        "region": "THIES",
+        "annee": 2021,
+        "letalite": 0.0014980026631158455,
+        "y": 0,
+        "pc1": 0.1411,
+        "pc2": -0.8963
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2021,
+        "letalite": 0.001256281407035176,
+        "y": 0,
+        "pc1": 0.2424,
+        "pc2": 1.3273
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2022,
+        "letalite": 0.0025685640898168863,
+        "y": 0,
+        "pc1": 0.2114,
+        "pc2": -0.0904
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2022,
+        "letalite": 0.006273708783192297,
+        "y": 1,
+        "pc1": 1.0103,
+        "pc2": -1.3004
+      },
+      {
+        "region": "FATICK",
+        "annee": 2022,
+        "letalite": 0.005283317923656056,
+        "y": 1,
+        "pc1": 0.5907,
+        "pc2": -0.8551
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2022,
+        "letalite": 0.003929273084479371,
+        "y": 1,
+        "pc1": 1.2129,
+        "pc2": -0.9305
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2022,
+        "letalite": 0.003770589402659258,
+        "y": 1,
+        "pc1": 1.8202,
+        "pc2": -0.2484
+      },
+      {
+        "region": "KEDOUGOU",
+        "annee": 2022,
+        "letalite": 0.0008818342151675485,
+        "y": 0,
+        "pc1": 2.6922,
+        "pc2": 1.3525
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2022,
+        "letalite": 0.0024363233665559247,
+        "y": 0,
+        "pc1": 1.1847,
+        "pc2": -0.0364
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2022,
+        "letalite": 0.003524804177545692,
+        "y": 1,
+        "pc1": 1.5908,
+        "pc2": -0.3393
+      },
+      {
+        "region": "MATAM",
+        "annee": 2022,
+        "letalite": 0.0005966587112171838,
+        "y": 0,
+        "pc1": 1.355,
+        "pc2": 2.0952
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2022,
+        "letalite": 0.007854406130268199,
+        "y": 1,
+        "pc1": 1.1971,
+        "pc2": 0.0347
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2022,
+        "letalite": 0.008166969147005444,
+        "y": 1,
+        "pc1": 1.4401,
+        "pc2": -0.7232
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2022,
+        "letalite": 0.009899239879794944,
+        "y": 1,
+        "pc1": 1.9574,
+        "pc2": -1.2032
+      },
+      {
+        "region": "THIES",
+        "annee": 2022,
+        "letalite": 0.006191950464396285,
+        "y": 1,
+        "pc1": 0.3116,
+        "pc2": -0.7672
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2022,
+        "letalite": 0.007146783947223749,
+        "y": 1,
+        "pc1": 1.1795,
+        "pc2": 0.97
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2023,
+        "letalite": 0.0050570386922262735,
+        "y": 1,
+        "pc1": 0.2399,
+        "pc2": -0.6742
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2023,
+        "letalite": 0.009145354483651667,
+        "y": 1,
+        "pc1": 1.395,
+        "pc2": -1.3587
+      },
+      {
+        "region": "FATICK",
+        "annee": 2023,
+        "letalite": 0.009472817133443162,
+        "y": 1,
+        "pc1": 0.9015,
+        "pc2": -0.8121
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2023,
+        "letalite": 0.003770739064856712,
+        "y": 1,
+        "pc1": 1.745,
+        "pc2": -0.0465
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2023,
+        "letalite": 0.0007293946024799417,
+        "y": 0,
+        "pc1": 1.1501,
+        "pc2": 0.965
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2023,
+        "letalite": 0.010174418604651164,
+        "y": 1,
+        "pc1": 1.8509,
+        "pc2": 0.7113
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2023,
+        "letalite": 0.0042569659442724455,
+        "y": 1,
+        "pc1": 1.1658,
+        "pc2": -0.7259
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2023,
+        "letalite": 0.0125,
+        "y": 1,
+        "pc1": 2.2867,
+        "pc2": 0.6644
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2023,
+        "letalite": 0.013317191283292978,
+        "y": 1,
+        "pc1": 2.2955,
+        "pc2": -0.3303
+      },
+      {
+        "region": "THIES",
+        "annee": 2023,
+        "letalite": 0.008870740636440439,
+        "y": 1,
+        "pc1": 0.3087,
+        "pc2": -0.5203
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2024,
+        "letalite": 0.0025806451612903226,
+        "y": 0,
+        "pc1": 0.3049,
+        "pc2": -0.7309
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2024,
+        "letalite": 0.004164820558263181,
+        "y": 1,
+        "pc1": 1.2947,
+        "pc2": -1.279
+      },
+      {
+        "region": "FATICK",
+        "annee": 2024,
+        "letalite": 0.007540744344441742,
+        "y": 1,
+        "pc1": 1.2252,
+        "pc2": -0.0378
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2024,
+        "letalite": 0.0012172854534388314,
+        "y": 0,
+        "pc1": 2.6504,
+        "pc2": 1.3392
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2024,
+        "letalite": 0.004970628106642567,
+        "y": 1,
+        "pc1": 2.1232,
+        "pc2": -0.2113
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2024,
+        "letalite": 0.006772908366533864,
+        "y": 1,
+        "pc1": 0.7738,
+        "pc2": -0.549
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2024,
+        "letalite": 0.001281640499839795,
+        "y": 0,
+        "pc1": 1.8394,
+        "pc2": 1.5205
+      },
+      {
+        "region": "MATAM",
+        "annee": 2024,
+        "letalite": 0.005876068376068376,
+        "y": 1,
+        "pc1": 2.0864,
+        "pc2": 0.6608
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2024,
+        "letalite": 0.001466275659824047,
+        "y": 0,
+        "pc1": 1.3702,
+        "pc2": 0.0182
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2024,
+        "letalite": 0.00741839762611276,
+        "y": 1,
+        "pc1": 2.7838,
+        "pc2": 1.3467
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2024,
+        "letalite": 0.015433610975012248,
+        "y": 1,
+        "pc1": 2.1737,
+        "pc2": -1.1766
+      },
+      {
+        "region": "THIES",
+        "annee": 2024,
+        "letalite": 0.006181134103735555,
+        "y": 1,
+        "pc1": 0.2427,
+        "pc2": -0.5299
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2024,
+        "letalite": 0.016901408450704224,
+        "y": 1,
+        "pc1": 1.3795,
+        "pc2": 1.8917
+      },
+      {
+        "region": "DAKAR",
+        "annee": 2025,
+        "letalite": 0.0023029682702149436,
+        "y": 0,
+        "pc1": 0.7716,
+        "pc2": 1.1696
+      },
+      {
+        "region": "DIOURBEL",
+        "annee": 2025,
+        "letalite": 0.007585899152164213,
+        "y": 1,
+        "pc1": 1.468,
+        "pc2": -0.8908
+      },
+      {
+        "region": "FATICK",
+        "annee": 2025,
+        "letalite": 0.00676923076923077,
+        "y": 1,
+        "pc1": 0.7362,
+        "pc2": -0.433
+      },
+      {
+        "region": "KAFFRINE",
+        "annee": 2025,
+        "letalite": 0.0027643400138217,
+        "y": 0,
+        "pc1": 1.7191,
+        "pc2": 1.0095
+      },
+      {
+        "region": "KAOLACK",
+        "annee": 2025,
+        "letalite": 0.05118483412322275,
+        "y": 1,
+        "pc1": 1.5076,
+        "pc2": 0.2284
+      },
+      {
+        "region": "KOLDA",
+        "annee": 2025,
+        "letalite": 0.013186813186813187,
+        "y": 1,
+        "pc1": 0.9945,
+        "pc2": 0.3845
+      },
+      {
+        "region": "LOUGA",
+        "annee": 2025,
+        "letalite": 0.0017809439002671415,
+        "y": 0,
+        "pc1": 1.5586,
+        "pc2": 0.9225
+      },
+      {
+        "region": "MATAM",
+        "annee": 2025,
+        "letalite": 0.005109862033725089,
+        "y": 1,
+        "pc1": 2.3365,
+        "pc2": 1.5192
+      },
+      {
+        "region": "SAINT LOUIS",
+        "annee": 2025,
+        "letalite": 0.009103641456582634,
+        "y": 1,
+        "pc1": 1.0306,
+        "pc2": 0.4245
+      },
+      {
+        "region": "SEDHIOU",
+        "annee": 2025,
+        "letalite": 0.010948905109489052,
+        "y": 1,
+        "pc1": 2.2549,
+        "pc2": 1.5714
+      },
+      {
+        "region": "TAMBACOUNDA",
+        "annee": 2025,
+        "letalite": 0.012102874432677761,
+        "y": 1,
+        "pc1": 1.6151,
+        "pc2": -0.8711
+      },
+      {
+        "region": "THIES",
+        "annee": 2025,
+        "letalite": 0.006851192107426692,
+        "y": 1,
+        "pc1": 0.6423,
+        "pc2": 0.4733
+      },
+      {
+        "region": "ZIGUINCHOR",
+        "annee": 2025,
+        "letalite": 0.0017271157167530224,
+        "y": 0,
+        "pc1": 1.4461,
+        "pc2": 1.9023
+      }
+    ]
+  },
+  "nettoyage": {
+    "erreurs_aberrantes": 2,
+    "sans_donnee_de_deces": 8,
+    "sans_cas": 0
+  }
+}
